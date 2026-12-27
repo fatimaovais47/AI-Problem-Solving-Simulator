@@ -1,0 +1,8 @@
+Algorithm,Execution Time (ms),Memory (KB),Nodes Explored,Solution Cost
+BFS,0.2344,0.0,8,3
+DFS,0.1918,0.0,5,3
+UCS,0.2886,0.0,8,3
+DLS,0.1831,0.0,5,3
+IDS,0.3329,0.0,16,3
+Greedy,0.1784,0.0,4,3
+A*,0.1903,0.0,7,3
