@@ -10,7 +10,7 @@ from algorithms.dls import dls
 from algorithms.ids import ids
 from algorithms.greedy import greedy
 from algorithms.astar import astar
-from fuzzy_logic.fuzzy_decision import run_fuzzy_system
+
 
 st.set_page_config(
     page_title="AI Problem Solving Simulator",
